@@ -1,0 +1,4 @@
+audit,n_train,n_test,micro_f1,macro_f1,sample_f1,macro_f1_ci_low,macro_f1_ci_mid,macro_f1_ci_high,removed_features
+random_stratified_holdout,1500,500,0.9834586466165414,0.9784559895581321,0.4774666666666667,0.9611987786866963,0.9782639511005911,0.9898158137182633,
+accession_order_holdout,1500,500,0.9834710743801653,0.9690175568728069,0.5229333333333333,,,,
+leakage_feature_ablation,1500,500,0.7542087542087542,0.7855138978668391,0.34264761904761903,,,,length;hydrophobic_fraction;charged_fraction;net_charge_proxy;low_complexity_fraction;cysteine_fraction;longest_homopolymer;glyco_motif_count;instability_proxy

@@ -1,0 +1,8 @@
+tail_scenario,n,pred_prev__label_aggregation_caution,pred_prev__label_charge_extreme,pred_prev__label_low_complexity_caution,pred_prev__label_cysteine_rich,pred_prev__label_length_caution
+aggregation_prone_stress,250,1.0,0.212,0.512,0.128,0.344
+combined_tail_stress,250,0.932,0.292,0.948,0.284,0.52
+cysteine_rich_stress,250,0.736,0.244,0.564,0.28,0.0
+high_charge_stress,250,0.708,0.944,0.504,0.084,0.376
+long_protein_stress,250,0.736,0.212,0.524,0.088,0.96
+low_complexity_stress,250,0.964,0.192,1.0,0.08,0.328
+negative_charge_stress,250,0.712,0.412,0.5,0.08,0.332

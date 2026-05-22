@@ -1,0 +1,2 @@
+n_rows,n_train,n_test,n_labels,micro_f1,macro_f1,sample_f1,mean_label_accuracy,stratified_split_used,best_n_estimators,best_max_depth,best_min_samples_leaf
+2000,1500,500,5,0.9834586466165414,0.9784559895581321,0.4774666666666667,0.9955999999999999,False,400,,2

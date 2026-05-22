@@ -1,0 +1,53 @@
+project:
+  name: proteogan_guard
+  seed: 42
+
+dataset:
+  uniprot_url: "https://rest.uniprot.org/uniprotkb/search"
+  query: "(reviewed:true) AND (organism_id:9606)"
+  size: 2000
+  fields: "accession,id,protein_name,organism_name,length,sequence"
+
+features:
+  max_reasonable_length: 1200
+  min_reasonable_length: 40
+  hydrophobic_fraction_caution: 0.45
+  charged_fraction_caution: 0.35
+  net_charge_abs_caution: 45
+  low_complexity_fraction_caution: 0.32
+  cysteine_fraction_caution: 0.08
+  homopolymer_run_caution: 6
+  glyco_motif_caution: 8
+  instability_proxy_caution: 0.42
+
+model:
+  test_size: 0.25
+  cv_folds: 5
+  n_estimators_grid: [200, 400]
+  max_depth_grid: [null, 12, 24]
+  min_samples_leaf_grid: [1, 2, 4]
+
+gan:
+  latent_dim: 16
+  hidden_dim: 64
+  epochs: 120
+  batch_size: 64
+  lr: 0.0008
+  synthetic_samples: 1000
+
+paths:
+  raw_uniprot_tsv: "data/raw/uniprot_reviewed_human.tsv"
+  feature_table: "data/processed/protein_features.csv"
+  model_path: "models/developability_model.joblib"
+  scaler_path: "models/feature_scaler.joblib"
+  gan_path: "models/feature_gan.pt"
+  metrics_path: "results/metrics.csv"
+  per_label_metrics_path: "results/per_label_metrics.csv"
+  tuning_results: "results/tuning_results.csv"
+  label_imbalance: "results/label_imbalance.csv"
+  gan_audit: "results/gan_audit.csv"
+  synthetic_features: "results/synthetic_feature_profiles.csv"
+  overfit_audit_summary: "results/overfit_audit_summary.csv"
+  overfit_audit_per_label: "results/overfit_audit_per_label.csv"
+  error_audit: "results/error_audit.csv"
+  report_path: "reports/analysis_report.md"

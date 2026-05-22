@@ -1,0 +1,16 @@
+audit,label,support,precision,recall,f1
+random_stratified_holdout,label_aggregation_caution,114,1.0,0.9912280701754386,0.9955947136563876
+random_stratified_holdout,label_charge_extreme,48,0.9761904761904762,0.8541666666666666,0.9111111111111111
+random_stratified_holdout,label_low_complexity_caution,111,1.0,0.990990990990991,0.995475113122172
+random_stratified_holdout,label_cysteine_rich,13,1.0,1.0,1.0
+random_stratified_holdout,label_length_caution,50,0.9803921568627451,1.0,0.9900990099009901
+accession_order_holdout,label_aggregation_caution,122,1.0,0.9918032786885246,0.9958847736625515
+accession_order_holdout,label_charge_extreme,61,1.0,0.8524590163934426,0.9203539823008849
+accession_order_holdout,label_low_complexity_caution,112,1.0,0.9910714285714286,0.9955156950672646
+accession_order_holdout,label_cysteine_rich,7,0.875,1.0,0.9333333333333333
+accession_order_holdout,label_length_caution,66,1.0,1.0,1.0
+leakage_feature_ablation,label_aggregation_caution,114,0.8214285714285714,0.40350877192982454,0.5411764705882353
+leakage_feature_ablation,label_charge_extreme,48,0.875,0.4375,0.5833333333333334
+leakage_feature_ablation,label_low_complexity_caution,111,0.8545454545454545,0.8468468468468469,0.8506787330316742
+leakage_feature_ablation,label_cysteine_rich,13,1.0,1.0,1.0
+leakage_feature_ablation,label_length_caution,50,0.9090909090909091,1.0,0.9523809523809523

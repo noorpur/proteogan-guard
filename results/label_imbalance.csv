@@ -1,0 +1,9 @@
+label,role,positives,negatives,prevalence,neg_to_pos_ratio,status
+label_aggregation_caution,model_label,471,1529,0.2355,3.246284501061571,represented
+label_charge_extreme,model_label,200,1800,0.1,9.0,represented
+label_low_complexity_caution,model_label,445,1555,0.2225,3.49438202247191,represented
+label_cysteine_rich,model_label,49,1951,0.0245,39.816326530612244,imbalanced
+label_length_caution,model_label,215,1785,0.1075,8.30232558139535,represented
+label_developability_caution,rule_only_safety_check,1051,949,0.5255,0.9029495718363464,represented
+label_noncanonical_residue_present,rule_only_safety_check,2,1998,0.001,999.0,very_rare
+label_stop_or_gap_present,rule_only_safety_check,0,2000,0.0,inf,absent
